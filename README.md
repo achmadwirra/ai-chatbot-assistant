@@ -1,4 +1,5 @@
 # AI Chatbot Assistant
+<img width="1720" height="1400" alt="image" src="https://github.com/user-attachments/assets/41e58b3a-2379-4f9f-980b-831cecd9cf2f" />
 
 A powerful AI-driven chatbot assistant built with modern web technologies. This project features a Next.js frontend, an Express backend, and leverages Groq Vision for advanced AI capabilities.
 
