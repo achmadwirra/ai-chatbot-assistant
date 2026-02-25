@@ -1,0 +1,47 @@
+﻿node.exe : D:\project\a
+i-chatbot-assistant\ser
+ver\src\prisma.ts:1
+At C:\Program Files\nod
+ejs\npx.ps1:29 char:3
++   & $NODE_EXE 
+$NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (D:\project\ai   
+ -c...src\prisma.ts    
+:1:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+import { PrismaClient 
+} from 
+'@prisma/client';
+         ^
+
+SyntaxError: The 
+requested module 
+'@prisma/client' does 
+not provide an export 
+named 'PrismaClient'
+    at 
+ModuleJob._instantiate 
+(node:internal/modules/
+esm/module_job:180:21)
+    at async 
+ModuleJob.run (node:int
+ernal/modules/esm/modul
+e_job:263:5)
+    at async onImport.t
+racePromise.__proto__ (
+node:internal/modules/e
+sm/loader:578:26)
+    at async asyncRunEn
+tryPointWithESMLoader (
+node:internal/modules/r
+un_main:116:5)
+
+Node.js v22.14.0

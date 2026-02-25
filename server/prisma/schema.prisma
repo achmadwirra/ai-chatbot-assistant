@@ -1,0 +1,47 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id           String         @id @default(uuid()) @db.Uuid
+  email        String         @unique
+  name         String?
+  passwordHash String
+  conversations Conversation[]
+}
+
+model Conversation {
+  id        String    @id @default(uuid()) @db.Uuid
+  title     String?
+  model     String
+  deletedAt DateTime?
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+  userId    String    @db.Uuid
+  user      User      @relation(fields: [userId], references: [id])
+  messages  Message[]
+}
+
+enum Role {
+  USER
+  ASSISTANT
+  SYSTEM
+}
+
+model Message {
+  id             String       @id @default(uuid()) @db.Uuid
+  role           Role
+  content        String
+  tokenCount     Int?
+  conversationId String       @db.Uuid
+  conversation   Conversation @relation(fields: [conversationId], references: [id])
+  attachments    Json?
+  createdAt      DateTime     @default(now())
+}

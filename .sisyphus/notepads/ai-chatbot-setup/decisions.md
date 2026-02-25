@@ -1,0 +1,4 @@
+- Used Axios for client-side auth state handling to support silent refresh pattern.
+- Minimalistic UI for auth pages to focus on functionality first.
+- Used standard `EventSource` for SSE streaming since cookies handle authentication and custom headers were not required for this phase.
+- Implemented a basic "typing" effect by appending chunks to the last message in the frontend state.

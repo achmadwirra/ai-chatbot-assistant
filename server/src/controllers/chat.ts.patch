@@ -1,0 +1,11 @@
+--- server/src/controllers/chat.ts
++++ server/src/controllers/chat.ts
+@@ -10,7 +10,10 @@
+   try {
+     const prompt = `Summarize the following message into a short, catchy title (max 5 words): "${message}"`;
+     let title = '';
+-    const stream = groqProvider.streamChat([{ role: 'user', content: prompt }]);
++    const stream = groqProvider.streamChat([{ role: 'USER', content: prompt }]);
+     for await (const chunk of stream) {
+       title += chunk;
+     }
